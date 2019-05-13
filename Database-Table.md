@@ -1,6 +1,4 @@
-Welcome to the planBut wiki!
-
-
+MariaDB(MySQL)에 아래 테이블 추가
 
 
 -- 회원 테이블 ----------------------------------------
